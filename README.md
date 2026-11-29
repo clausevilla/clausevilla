@@ -14,7 +14,7 @@ Open to collaboration and eager to participate in innovative projects! [<img ali
 ### Languages and Tools:
           
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,js,ts,c,cpp,java,mysql,nestjs,django,cmake,py,pytorch,react,vue,aws,bash&perline=9" />
+    <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,js,ts,c,cpp,java,mysql,nestjs,django,vue,py,angular,dotnet,cs,bash,gcp&perline=9" />
   </a>
 
           
